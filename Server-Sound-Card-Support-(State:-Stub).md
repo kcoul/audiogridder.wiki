@@ -55,7 +55,7 @@ AudioGridderMidi has the same four scenarios as AudioGridderFX, but for MIDI.
 
 * For any server for which any custom audio/MIDI I/O routings are no longer possible, most commonly due to the hardware no longer being visible to the OS, the best fallback behaviour is probably to take no specific automatic action, alert the user, and allow them to fix it
 * In scenarios where the user is migrating sessions from one distributed hardware setup to another, they will need to remap any dangling audio/MIDI I/O routings manually
-* Overall, the design here should be fairly similar to Ableton Live's "missing audio samples" presenter, showing the user when all dangling audio/MIDI routings have been rectified for a given DAW session.
+* Overall, the design here should be fairly similar to Ableton Live's "missing audio samples" presenter, showing the user how many dangling audio/MIDI routings are left, and when all have been rectified for a given DAW session.
 
 
 

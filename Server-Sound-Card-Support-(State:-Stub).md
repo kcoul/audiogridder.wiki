@@ -44,7 +44,7 @@ AudioGridderMidi has the same four scenarios as AudioGridderFX, but for MIDI.
 * The user could be suggested to synchronize audio device clocks if possible (Word clock, AES/ABU, ADAT/Optical, etc.)
 * The available I/O of the selected audio and MIDI devices could then become available to the client, to be shown in the per-plugin routing matrix view (see below)
 * Devices that do not have a supported sample rate matching the current DAW session sample rate should be filtered from the list (if Servers are not currently privy to DAW session SR, sharing DAW session SR to Servers should be the first step here...)
-* Server Sound Cards should be locked to the SR of the Client DAW session, and almost certainly the same Buffer Size as well.
+* The Server Sound Card should be locked to the SR of the Client DAW session, and almost certainly the same Buffer Size as well.
 
 ## Client Side
 

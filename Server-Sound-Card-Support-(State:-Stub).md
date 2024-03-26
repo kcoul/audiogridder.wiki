@@ -39,9 +39,10 @@ AudioGridderMidi has the same four scenarios as AudioGridderFX, but for MIDI.
 
 ## Server Side
 
-* The Server would first need a global setting in its' Server Settings window, determining whether to enable physical I/O in addition to the always-enabled network audio/MIDI I/O. 
-* Enabling either would allow the user the ability to specify their desired audio and MIDI devices.
-* The specifications of the selected audio and MIDI devices (number of inputs and outputs, supported sample rates, etc.) would then become available to the client
+* The Server would first need to add a global setting in the Server Settings window, offering whether to enable physical I/O in addition to the always-enabled network audio/MIDI I/O. 
+* Enabling either would allow the user the ability to a **single** physical audio and MIDI device.
+* The user could be suggested to synchronize audio device clocks if possible (Word clock, AES/ABU, ADAT/Optical, etc.)
+* The available I/O of the selected audio and MIDI devices (number of inputs and outputs, supported sample rates, etc.) could then become available to the client, to be shown in the per-plugin routing matrix view (see below)
 
 ## Client Side
 

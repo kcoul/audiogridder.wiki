@@ -1,9 +1,34 @@
+# Overview
+
 Feature implementation will have three development stages, which will move in parallel with feature quality stages:
 
+## Legend
+
 State: Stub         | Feature Development Planning Stage
+State: Experimental | Support on kcoul fork
+State: Alpha        | Support on upstream fork, no release yet
+State: Beta         | Support on upstream fork with release out
 
-State: Experimental | No Soundcard Synchronization
+# Scenarios
 
-State: Alpha        | Hardware Level Soundcard Synchronization
+## AudioGridderFX
 
-State: Beta         | Software Level Soundcard Synchronization
+There are four scenarios for AudioGridderFX:
+
+1. Full-duplex (already implemented) scenario: audio is routed into FX over network, and processed audio is sent back to client over network
+2. Half-duplex scenario 1: Audio is routed into FX over network, but is sent to output on server's audio card
+3. Half-duplex scenario 2: Audio is received from server's audio card, but sent back to client over network
+4. 0-duplex scenario: Audio is both received from server's audio card, and processed audio is sent to output on server's audio card
+
+AudioGridderInst has a 2x2 matrix of scenarios:
+
+1. Instrument audio output can be either sent back over network, or sent to output on server's audio card
+2. Instrument's MIDI input could be either from network, or from server's MIDI interface
+
+AudioGridderMidi has the same four scenarios as AudioGridderFX, but for MIDI.
+
+
+
+
+
+

@@ -20,10 +20,14 @@ There are four scenarios for AudioGridderFX:
 3. Half-duplex scenario 2: Audio is received from server's audio card, but sent back to client over network
 4. 0-duplex scenario: Audio is both received from server's audio card, and processed audio is sent to output on server's audio card
 
+## AudioGridderInst
+
 AudioGridderInst has a 2x2 matrix of scenarios:
 
 1. Instrument audio output can be either sent back over network, or sent to output on server's audio card
 2. Instrument's MIDI input could be either from network, or from server's MIDI interface
+
+## AudioGridderMidi
 
 AudioGridderMidi has the same four scenarios as AudioGridderFX, but for MIDI.
 

@@ -35,6 +35,25 @@ AudioGridderInst has a 2x2 matrix of scenarios:
 
 AudioGridderMidi has the same four scenarios as AudioGridderFX, but for MIDI.
 
+# Interface Design
+
+## Server Side
+
+* The Server would first need a global setting in its' Server Settings window, determining whether to enable physical I/O in addition to the always-enabled network audio/MIDI I/O. 
+* Enabling either would allow the user the ability to specify their desired audio and MIDI devices.
+* The specifications of the selected audio and MIDI devices (number of inputs and outputs, supported sample rates, etc.) would then become available to the client
+
+## Client Side
+
+* A routing matrix view should be presented to the user for any plugin launched on a server that has its physical audio/MIDI I/O enabled.
+* This would allow routing audio and MIDI in any way specified in the Scenarios section above
+* Custom routings should therefore be persisted by the DAW session on the client side, except in fallback conditions (see below)
+
+# Fallback Behaviour
+
+* For any server for which any custom audio/MIDI I/O routings are no longer possible, most commonly due to the hardware no longer being visible to the OS, the best fallback behaviour is probably to take no specific automatic action, alert the user, and allow them to fix it
+* In scenarios where the user is migrating sessions from one distributed hardware setup to another, they will need to remap any dangling audio/MIDI I/O routings manually
+* Overall, the design here should be fairly similar to Ableton Live's "missing audio samples" presenter, showing the user when all dangling audio/MIDI routings have been rectified for a given DAW session.
 
 
 

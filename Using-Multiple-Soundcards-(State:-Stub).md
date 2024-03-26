@@ -5,8 +5,11 @@ Feature implementation will have three development stages, which will move in pa
 ## Legend
 
 State: Stub         | Feature Development Planning Stage
+
 State: Experimental | Support on kcoul fork
+
 State: Alpha        | Support on upstream fork, no release yet
+
 State: Beta         | Support on upstream fork with release out
 
 # Scenarios

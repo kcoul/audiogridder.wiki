@@ -1,6 +1,7 @@
 # Overview
 
-Feature implementation will have three development stages, which will move in parallel with feature quality stages:
+This feature will enable a single audio and/or MIDI interface on the server to be used instead of network audio/MIDI.
+It will offer a routing matrix on a per-plugin basis. It will not allow splicing of any signals across both network/physical I/O.
 
 ## Legend
 

@@ -48,7 +48,10 @@ AudioGridderMidi has the same four scenarios as AudioGridderFX, but for MIDI.
 
 ## Client Side
 
-* A new routing matrix view should be presented to the user for any plugin launched on a server that has its physical audio/MIDI I/O enabled. ![routing-matrix](https://imgur.com/a/RfgSwlf)
+* A new routing matrix view should be presented to the user for any plugin launched on a server that has its physical audio/MIDI I/O enabled. 
+
+![routing-matrix](https://i.imgur.com/b5exZDp.png)
+
 * This would allow routing audio and MIDI in any way specified in the Scenarios section above
 * Custom routings should therefore be persisted by the DAW session on the client side, except in fallback conditions (see below)
 

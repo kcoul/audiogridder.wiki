@@ -1,7 +1,7 @@
 # Overview
 
 This feature will enable a single audio and/or MIDI interface on the server to be used instead of network audio/MIDI.
-It will offer a routing matrix on a per-plugin basis. It will not allow splicing of any signals across both network/physical I/O.
+It will offer a routing matrix on a per-plugin(-chain) basis. It will not allow splicing of any signals across both network/physical I/O.
 
 ## Legend
 
@@ -42,7 +42,7 @@ AudioGridderMidi has the same four scenarios as AudioGridderFX, but for MIDI.
 * The Server would first need to add a global setting in the Server Settings window, offering whether to enable physical I/O in addition to the always-enabled network audio/MIDI I/O. 
 * Enabling either would allow the user the ability to a **single** physical audio and MIDI device.
 * The user could be suggested to synchronize audio device clocks if possible (Word clock, AES/ABU, ADAT/Optical, etc.)
-* The available I/O of the selected audio and MIDI devices could then become available to the client, to be shown in the per-plugin routing matrix view (see below)
+* The available I/O of the selected audio and MIDI devices could then become available to the client, to be shown in the per-plugin(-chain) routing matrix view (see below)
 * Devices that do not have a supported sample rate matching the current DAW session sample rate should be filtered from the list (if Servers are not currently privy to DAW session SR, sharing DAW session SR to Servers should be the first step here...)
 * The Server Sound Card should be locked to the SR of the Client DAW session, and almost certainly the same Buffer Size as well.
 

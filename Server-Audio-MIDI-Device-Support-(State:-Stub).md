@@ -42,13 +42,13 @@ AudioGridderMidi has the same four scenarios as AudioGridderFX, but for MIDI.
 * The Server would first need to add a global setting in the Server Settings window, offering whether to enable physical I/O in addition to the always-enabled network audio/MIDI I/O. 
 * Enabling either would allow the user the ability to a **single** physical audio and MIDI device.
 * The user could be suggested to synchronize audio device clocks if possible (Word clock, AES/ABU, ADAT/Optical, etc.)
-* The available I/O of the selected audio and MIDI devices could then become available to the client, to be shown in the per-plugin(-chain) routing matrix view (see below)
+* The available I/O of the selected audio and MIDI devices could then become available to the client, to be shown in a new per-plugin(-chain) routing matrix view (see below)
 * Devices that do not have a supported sample rate matching the current DAW session sample rate should be filtered from the list (if Servers are not currently privy to DAW session SR, sharing DAW session SR to Servers should be the first step here...)
 * The Server Sound Card should be locked to the SR of the Client DAW session, and almost certainly the same Buffer Size as well.
 
 ## Client Side
 
-* A routing matrix view should be presented to the user for any plugin launched on a server that has its physical audio/MIDI I/O enabled.
+* A new routing matrix view should be presented to the user for any plugin launched on a server that has its physical audio/MIDI I/O enabled. ![routing-matrix](https://imgur.com/a/RfgSwlf)
 * This would allow routing audio and MIDI in any way specified in the Scenarios section above
 * Custom routings should therefore be persisted by the DAW session on the client side, except in fallback conditions (see below)
 

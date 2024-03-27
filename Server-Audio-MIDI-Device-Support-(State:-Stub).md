@@ -1,7 +1,7 @@
 # Overview
 
 This feature will enable a single audio and/or MIDI interface on the server to be used instead of network audio/MIDI.
-It will offer a routing matrix on a per-plugin(-chain) basis. It will not allow splicing of any signals across both network/physical I/O.
+It will offer a routing matrix on a per-plugin(-chain) basis. It will not allow splicing of any signals across both network/physical I/O, at least until the specification below is relatively stable.
 
 ## Legend
 

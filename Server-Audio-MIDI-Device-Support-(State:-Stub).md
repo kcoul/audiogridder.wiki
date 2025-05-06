@@ -61,7 +61,22 @@ AudioGridderMidi has the same four scenarios as AudioGridderFX, but for MIDI.
 * In scenarios where the user is migrating sessions from one distributed hardware setup to another, they will need to remap any dangling audio/MIDI I/O routings manually
 * Overall, the design here should be fairly similar to Ableton Live's "missing audio samples" presenter, showing the user how many dangling audio/MIDI routings are left, and when all have been rectified for a given DAW session.
 
+# Initial Testing Setup
 
+## Client (Intel-based tower)
+
+1. macOS Sequoia
+2. Windows 11
+3. Ubuntu Studio
+
+## Servers
+1. M4 Mac Mini
+2. Windows 10 machine with Nvidia 3060 for testing GPU support
+3. Raspberry Pi 5
+
+## Sound Cards
+* All machines will use a MOTU Ultralite MK3 Hybrid, except the Raspberry Pi
+* RPi will initially use a HifiBerry DAC+ ADC Pro hat, and later a Studio DAC8x
 
 
 

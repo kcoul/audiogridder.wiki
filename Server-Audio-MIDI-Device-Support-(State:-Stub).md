@@ -39,12 +39,12 @@ AudioGridderMidi has the same four scenarios as AudioGridderFX, but for MIDI.
 
 ## Server Side
 
-* The Server would first need to add a global setting in the Server Settings window, offering whether to enable physical I/O in addition to the always-enabled network audio/MIDI I/O. 
-* Enabling either would allow the user the ability to a **single** physical audio and MIDI device.
-* The user could be suggested to synchronize audio device clocks if possible (Word clock, AES/ABU, ADAT/Optical, etc.)
+* The Server would first need to add a global setting in the Server Settings window, offering whether to enable physical I/O in addition to the always-enabled network audio/MIDI I/O. [DONE]
+* Enabling either would allow the user the ability to a **single** physical audio and MIDI output device. Multiple MIDI input devices should not be a problem - this is the same convention as JUCE's AudioDeviceSelector, which will be used for initial testing, and possibly kept if the options offered don't cause problems in this usage scenario. 
+* The user could be suggested to synchronize audio device clocks if possible (Word clock, AES/ABU, ADAT/Optical, etc.) - testing with two MOTU UltraLite mk3's to start with - the server will take clock over ADAT from the client.
 * The available I/O of the selected audio and MIDI devices could then become available to the client, to be shown in a new per-plugin(-chain) routing matrix view (see below)
-* Devices that do not have a supported sample rate matching the current DAW session sample rate should be filtered from the list (if Servers are not currently privy to DAW session SR, sharing DAW session SR to Servers should be the first step here...)
-* The Server Sound Card should be locked to the SR of the Client DAW session, and almost certainly the same Buffer Size as well.
+* For initial testing, it will be the responsibility of the user to select a device sample rate that matches that of the client's. Later on we can lock rates by sending signals from the client to all connected servers
+* It is currently unclear whether Buffer Sizes should be locked as well, as one use-case would be to enable lowering buffer sizes by distributing work across machines, and it may not be possible to hit rock-bottom on all machines for various reasons - testing is needed to see what the behaviour will be when buffer sizes don't match, and we can lock them if we're seeing issues.
 
 ## Client Side
 
